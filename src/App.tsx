@@ -15,6 +15,9 @@ import { ProcessPage } from './pages/ProcessPage';
 import { ContactPage } from './pages/ContactPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { EstimatorPage } from './pages/EstimatorPage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { TermsOfHandoverPage } from './pages/TermsOfHandoverPage';
+import { WarrantyTermsPage } from './pages/WarrantyTermsPage';
 
 function AppContent() {
   const { currentPath } = useRouter();
@@ -48,6 +51,12 @@ function AppContent() {
             onOpenConsultation={() => setConsultationOpen(true)}
           />
         );
+      case '/privacy-policy':
+        return <PrivacyPolicyPage />;
+      case '/terms-of-handover':
+        return <TermsOfHandoverPage />;
+      case '/warranty-terms':
+        return <WarrantyTermsPage />;
       case '/':
       default:
         return (

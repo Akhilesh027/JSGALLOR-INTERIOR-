@@ -8,7 +8,10 @@ export type PageRoute =
   | '/estimator' 
   | '/process' 
   | '/about' 
-  | '/contact';
+  | '/contact'
+  | '/privacy-policy'
+  | '/terms-of-handover'
+  | '/warranty-terms';
 
 interface RouterContextType {
   currentPath: string;

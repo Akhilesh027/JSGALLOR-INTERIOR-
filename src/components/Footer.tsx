@@ -231,9 +231,9 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
             © {new Date().getFullYear()} JS GALLOR (Jaghsora Luxore Pvt Ltd). All rights reserved.
           </div>
           <div className="flex items-center gap-6">
-            <a href="#" className="hover:text-gray-800">Privacy Policy</a>
-            <a href="#" className="hover:text-gray-800">Terms of Handover</a>
-            <a href="#" className="hover:text-gray-800">Warranty Terms</a>
+            <button onClick={() => navigate('/privacy-policy')} className="hover:text-gray-800 cursor-pointer transition-colors">Privacy Policy</button>
+            <button onClick={() => navigate('/terms-of-handover')} className="hover:text-gray-800 cursor-pointer transition-colors">Terms of Handover</button>
+            <button onClick={() => navigate('/warranty-terms')} className="hover:text-gray-800 cursor-pointer transition-colors">Warranty Terms</button>
           </div>
         </div>
       </div>
